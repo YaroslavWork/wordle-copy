@@ -1,5 +1,16 @@
+:root {
+  --background: #121213;
+  --square-borders: #3A3A3C;
+  --square-background: #818384;
+  --square-text: #F8F8F8;
+  --square-correct: #538D4E;
+  --square-present: #B59F3B;
+}
+
 body {
   margin: 0;
+  background-color: var(--background);
+  color: var(--square-text);
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
@@ -11,3 +22,5 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
