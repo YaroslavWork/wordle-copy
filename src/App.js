@@ -1,14 +1,16 @@
 import './App.css';
+import Row from './components/Row/Row';
 import Square from './components/Square/Square';
 
 function App() {
   return (
     <div className="App">
-      <Square letter='a'></Square>
-      <Square letter='a'></Square>
-      <Square letter='a'></Square>
-      <Square letter='a'></Square>
-      <Square letter='a'></Square>
+      <Row></Row>
+      <Row></Row>
+      <Row></Row>
+      <Row></Row>
+      <Row></Row>
+      <Row></Row>
     </div>
   );
 }
