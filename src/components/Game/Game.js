@@ -6,6 +6,8 @@ export default function Game() {
   const [words, setWords] = useState(Array(6).fill(''))
   const [currentRow, setCurrentRow] = useState(0)
 
+  const rightWord = 'hello'
+
   function handlePlay(letter) {
     const nextWords = [...words]
     if (nextWords[currentRow].length < 5) {

@@ -9,3 +9,19 @@
     font-weight: bold;
     font-size: 24px;
 }
+
+.notFill {
+    background-color: var(--background);
+}
+
+.wrong {
+    background-color: var(--square-background);
+}
+
+.present {
+    background-color: var(--square-present);
+}
+
+.correct {
+    background-color: var(--square-correct);
+}
