@@ -1,17 +1,10 @@
 import './App.css';
-import Keyboard from './components/Keyboard/Keyboard';
-import Row from './components/Row/Row';
+import Game from './components/Game/Game';
 
 function App() {
   return (
     <div className="App">
-      <Row></Row>
-      <Row></Row>
-      <Row></Row>
-      <Row></Row>
-      <Row></Row>
-      <Row></Row>
-      <Keyboard></Keyboard>
+      <Game></Game>
     </div>
   );
 }
