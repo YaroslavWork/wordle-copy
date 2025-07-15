@@ -1,0 +1,14 @@
+.key {
+    width: 60px;
+    height: 80px;
+    background-color: var(--square-background);
+    border-radius: 4px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+    font-weight: bold;
+    font-size: 24px;
+    color: var(--square-text);
+    border: none;
+}

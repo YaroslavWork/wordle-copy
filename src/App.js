@@ -1,6 +1,6 @@
 import './App.css';
+import Key from './components/Key/Key';
 import Row from './components/Row/Row';
-import Square from './components/Square/Square';
 
 function App() {
   return (
@@ -11,6 +11,7 @@ function App() {
       <Row></Row>
       <Row></Row>
       <Row></Row>
+      <Key letter='q' ></Key>
     </div>
   );
 }
