@@ -1,5 +1,5 @@
 import './App.css';
-import Key from './components/Key/Key';
+import Keyboard from './components/Keyboard/Keyboard';
 import Row from './components/Row/Row';
 
 function App() {
@@ -11,7 +11,7 @@ function App() {
       <Row></Row>
       <Row></Row>
       <Row></Row>
-      <Key letter='q' ></Key>
+      <Keyboard></Keyboard>
     </div>
   );
 }

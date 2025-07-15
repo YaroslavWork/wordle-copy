@@ -8,7 +8,15 @@
     justify-content: center; /* horizontal */
     align-items: center;     /* vertical */
     font-weight: bold;
-    font-size: 24px;
+    font-size: 1.5rem;
     color: var(--square-text);
     border: none;
+}
+
+.small {
+    width: 60px;
+}
+
+.large {
+    width: 90px;
 }
