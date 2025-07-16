@@ -2,7 +2,7 @@ import React from 'react'
 import Key from '../Key/Key'
 import styles from './Keyboard.module.css'
 
-export default function Keyboard( {onProvideText, onRemoveText} ) {
+export default function Keyboard( {onProvideText, onRemoveText, onSubmitText} ) {
 
   return (
     <div className={styles.keyboard}>
@@ -30,7 +30,7 @@ export default function Keyboard( {onProvideText, onRemoveText} ) {
         <Key letter='l' onKeyClick={() => onProvideText('l')}></Key>
       </div>
       <div className={styles.row}>
-        <Key letter='enter' isSmall={false}></Key>
+        <Key letter='enter' isSmall={false} onKeyClick={() => onSubmitText()}></Key>
         <Key letter='z' onKeyClick={() => onProvideText('z')}></Key>
         <Key letter='x' onKeyClick={() => onProvideText('x')}></Key>
         <Key letter='c' onKeyClick={() => onProvideText('c')}></Key>
