@@ -2,43 +2,43 @@ import React from 'react'
 import Key from '../Key/Key'
 import styles from './Keyboard.module.css'
 
-export default function Keyboard( {onPlay} ) {
+export default function Keyboard( {onProvideText, onRemoveText} ) {
 
   return (
     <div className={styles.keyboard}>
       <div className={styles.row}>
-        <Key letter='q' onKeyClick={() => onPlay('q')}></Key>
-        <Key letter='w' onKeyClick={() => onPlay('w')}></Key>
-        <Key letter='e' onKeyClick={() => onPlay('e')}></Key>
-        <Key letter='r' onKeyClick={() => onPlay('r')}></Key>
-        <Key letter='t' onKeyClick={() => onPlay('t')}></Key>
-        <Key letter='y' onKeyClick={() => onPlay('y')}></Key>
-        <Key letter='u' onKeyClick={() => onPlay('u')}></Key>
-        <Key letter='i' onKeyClick={() => onPlay('i')}></Key>
-        <Key letter='o' onKeyClick={() => onPlay('o')}></Key>
-        <Key letter='p' onKeyClick={() => onPlay('p')}></Key>
+        <Key letter='q' onKeyClick={() => onProvideText('q')}></Key>
+        <Key letter='w' onKeyClick={() => onProvideText('w')}></Key>
+        <Key letter='e' onKeyClick={() => onProvideText('e')}></Key>
+        <Key letter='r' onKeyClick={() => onProvideText('r')}></Key>
+        <Key letter='t' onKeyClick={() => onProvideText('t')}></Key>
+        <Key letter='y' onKeyClick={() => onProvideText('y')}></Key>
+        <Key letter='u' onKeyClick={() => onProvideText('u')}></Key>
+        <Key letter='i' onKeyClick={() => onProvideText('i')}></Key>
+        <Key letter='o' onKeyClick={() => onProvideText('o')}></Key>
+        <Key letter='p' onKeyClick={() => onProvideText('p')}></Key>
       </div>
       <div className={styles.row}>
-        <Key letter='a' onKeyClick={() => onPlay('a')}></Key>
-        <Key letter='s' onKeyClick={() => onPlay('s')}></Key>
-        <Key letter='d' onKeyClick={() => onPlay('d')}></Key>
-        <Key letter='f' onKeyClick={() => onPlay('f')}></Key>
-        <Key letter='g' onKeyClick={() => onPlay('g')}></Key>
-        <Key letter='h' onKeyClick={() => onPlay('h')}></Key>
-        <Key letter='j' onKeyClick={() => onPlay('j')}></Key>
-        <Key letter='k' onKeyClick={() => onPlay('k')}></Key>
-        <Key letter='l' onKeyClick={() => onPlay('l')}></Key>
+        <Key letter='a' onKeyClick={() => onProvideText('a')}></Key>
+        <Key letter='s' onKeyClick={() => onProvideText('s')}></Key>
+        <Key letter='d' onKeyClick={() => onProvideText('d')}></Key>
+        <Key letter='f' onKeyClick={() => onProvideText('f')}></Key>
+        <Key letter='g' onKeyClick={() => onProvideText('g')}></Key>
+        <Key letter='h' onKeyClick={() => onProvideText('h')}></Key>
+        <Key letter='j' onKeyClick={() => onProvideText('j')}></Key>
+        <Key letter='k' onKeyClick={() => onProvideText('k')}></Key>
+        <Key letter='l' onKeyClick={() => onProvideText('l')}></Key>
       </div>
       <div className={styles.row}>
-        <Key letter='enter' isSmall={false} ></Key>
-        <Key letter='z' onKeyClick={() => onPlay('z')}></Key>
-        <Key letter='x' onKeyClick={() => onPlay('x')}></Key>
-        <Key letter='c' onKeyClick={() => onPlay('c')}></Key>
-        <Key letter='v' onKeyClick={() => onPlay('v')}></Key>
-        <Key letter='b' onKeyClick={() => onPlay('b')}></Key>
-        <Key letter='n' onKeyClick={() => onPlay('n')}></Key>
-        <Key letter='m' onKeyClick={() => onPlay('m')}></Key>
-        <Key letter='back' isSmall={false} ></Key>
+        <Key letter='enter' isSmall={false}></Key>
+        <Key letter='z' onKeyClick={() => onProvideText('z')}></Key>
+        <Key letter='x' onKeyClick={() => onProvideText('x')}></Key>
+        <Key letter='c' onKeyClick={() => onProvideText('c')}></Key>
+        <Key letter='v' onKeyClick={() => onProvideText('v')}></Key>
+        <Key letter='b' onKeyClick={() => onProvideText('b')}></Key>
+        <Key letter='n' onKeyClick={() => onProvideText('n')}></Key>
+        <Key letter='m' onKeyClick={() => onProvideText('m')}></Key>
+        <Key letter='back' isSmall={false} onKeyClick={() => onRemoveText()}></Key>
       </div>
     </div>
   )

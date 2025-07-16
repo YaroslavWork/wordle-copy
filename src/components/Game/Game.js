@@ -6,14 +6,21 @@ export default function Game() {
   const [words, setWords] = useState(Array(6).fill(''))
   const [currentRow, setCurrentRow] = useState(0)
 
-  const rightWord = 'hello'
-
-  function handlePlay(letter) {
+  function handleProvideText(letter) {
     const nextWords = [...words]
     if (nextWords[currentRow].length < 5) {
       nextWords[currentRow] += letter
+      setWords(nextWords)
     }
-    setWords(nextWords)
+  }
+
+  function handleRemoveText() {
+    const nextWords = [...words]
+    if (nextWords[currentRow].length > 0) {
+      console.log(nextWords[currentRow], nextWords[currentRow].slice(0, -1))
+      nextWords[currentRow] = nextWords[currentRow].slice(0, -1)
+      setWords(nextWords)
+    }
   }
 
   return (
@@ -24,7 +31,7 @@ export default function Game() {
       <Row word={words[3]}></Row>
       <Row word={words[4]}></Row>
       <Row word={words[5]}></Row>
-      <Keyboard onPlay={handlePlay}></Keyboard>
+      <Keyboard onProvideText={handleProvideText} onRemoveText={handleRemoveText}></Keyboard>
     </div>
   )
 }
